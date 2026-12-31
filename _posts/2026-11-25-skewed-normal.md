@@ -99,9 +99,9 @@ dat <- rNOten(n=10000, mu=15, sigma=7)
 hist(dat)
 ```
 
-<img src="../../../img/skewed_normal.png">
+<img src="../../../img/posts/skewed_normal.png">
 
-![](../img/skewed_normal.png)<!-- -->
+![](../img/posts/skewed_normal.png)<!-- -->
 
 ## Built
 
@@ -134,9 +134,9 @@ print(paste("Dat and dat2 are exactly equal: ", all.equal(dat, dat2)))
 hist(dat2)
 ```
 
-<img src="../../../img/skewed_replicated.png">
+<img src="../../../img/posts/skewed_replicated.png">
 
-![](../img/skewed_replicated.png)<!-- -->
+![](../img/posts/skewed_replicated.png)<!-- -->
 
 # Conclusion
 
